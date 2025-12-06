@@ -1,0 +1,459 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.barlow-thin {
+  font-family: "Barlow", sans-serif;
+  font-weight: 100;
+  font-style: normal;
+}
+
+.barlow-extralight {
+  font-family: "Barlow", sans-serif;
+  font-weight: 200;
+  font-style: normal;
+}
+
+.barlow-light {
+  font-family: "Barlow", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+}
+
+.barlow-regular {
+  font-family: "Barlow", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.barlow-medium {
+  font-family: "Barlow", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.barlow-semibold {
+  font-family: "Barlow", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+}
+
+.barlow-bold {
+  font-family: "Barlow", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.barlow-extrabold {
+  font-family: "Barlow", sans-serif;
+  font-weight: 800;
+  font-style: normal;
+}
+
+.barlow-black {
+  font-family: "Barlow", sans-serif;
+  font-weight: 900;
+  font-style: normal;
+}
+
+.barlow-thin-italic {
+  font-family: "Barlow", sans-serif;
+  font-weight: 100;
+  font-style: italic;
+}
+
+.barlow-extralight-italic {
+  font-family: "Barlow", sans-serif;
+  font-weight: 200;
+  font-style: italic;
+}
+
+.barlow-light-italic {
+  font-family: "Barlow", sans-serif;
+  font-weight: 300;
+  font-style: italic;
+}
+
+.barlow-regular-italic {
+  font-family: "Barlow", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.barlow-medium-italic {
+  font-family: "Barlow", sans-serif;
+  font-weight: 500;
+  font-style: italic;
+}
+
+.barlow-semibold-italic {
+  font-family: "Barlow", sans-serif;
+  font-weight: 600;
+  font-style: italic;
+}
+
+.barlow-bold-italic {
+  font-family: "Barlow", sans-serif;
+  font-weight: 700;
+  font-style: italic;
+}
+
+.barlow-extrabold-italic {
+  font-family: "Barlow", sans-serif;
+  font-weight: 800;
+  font-style: italic;
+}
+
+.barlow-black-italic {
+  font-family: "Barlow", sans-serif;
+  font-weight: 900;
+  font-style: italic;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  font-family: "Barlow", sans-serif;
+}
+
+.boasx {
+  width: 800px;
+  height: 300px;
+  margin: 10px;
+  background-color: rgb(41, 58, 63);
+}
+
+@media (max-width: 1000px) {
+  .box {
+    background-color: rgb(100, 150, 200);
+    margin: 10px;
+  }
+}
+
+.pre-order {
+  width: 175px;
+  height: 58px;
+  background-color: #e8eff2;
+  border: none;
+  border-radius: 8px;
+  color: #162542;
+  font-size: 16px;
+  cursor: pointer;
+  font-family: "barlow", sans-serif;
+  font-weight: 700;
+}
+
+pre-order:hover {
+  background-color: #162542;
+  color: #ffffff;
+  transition: 1s;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  width: 1110px;
+  align-items: center;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 55px;
+}
+
+.buttonsection {
+  display: flex;
+  justify-content: left;
+  align-items: center;
+  gap: 40px;
+  margin-top: 40px;
+}
+
+.pre-order1 {
+  width: 175px;
+  height: 58px;
+  background-color: #f16718;
+  border: none;
+  border-radius: 8px;
+  color: #ffffff;
+  font-size: 16px;
+  cursor: pointer;
+  font-family: "barlow", sans-serif;
+  font-weight: 700;
+}
+
+pre-order1:hover {
+  background-color: #162542;
+  color: #ffffff;
+  transition: 1s;
+}
+
+.nexttobutton {
+  color: #7b8bad;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 26px;
+  letter-spacing: 0px;
+}
+
+.headertext {
+  color: #7b8bad;
+  text-align: left;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 26px;
+  letter-spacing: 0px;
+  width: 445px;
+}
+
+.herosection {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  width: 1110px;
+  margin-top: 83px;
+}
+
+.typemastersection {
+  align-items: left;
+  gap: 24px;
+}
+
+.textsection {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.typemaster {
+  font-size: 56px;
+  color: #162542;
+  font-weight: 900;
+  letter-spacing: 0px;
+  line-height: 56px;
+}
+
+.emptybox {
+  position: absolute;
+  width: 255px;
+  height: 240px;
+  background-color: #e8eff2;
+  border-radius: 20px;
+  left: auto;
+  right: auto;
+  top: 196px;
+}
+
+.keyboarimage {
+  max-width: 540px;
+}
+
+@media (max-width: 1110px) {
+  .header {
+    gap: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    justify-content: center;
+  }
+  .typemaster {
+    font-size: 48px;
+    line-height: 48px;
+    height: 96px;
+    width: 339px;
+    text-align: left;
+  }
+  .headertext {
+    width: 339px;
+  }
+  .herosection {
+    margin-left: auto;
+    margin-right: auto;
+    gap: 69px;
+    align-items: left;
+    justify-content: center;
+    display: flex;
+  }
+
+  .keyboardimage {
+    max-width: 400px;
+  }
+  .secondsection {
+    flex-direction: column;
+    align-items: center;
+    width: auto;
+    margin-left: auto;
+    margin-right: auto;
+    gap: 0px;
+  }
+
+  .photo1 {
+    height: 320px;
+  }
+
+  .photo2 {
+    height: 320px;
+  }
+
+  .textsection2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: none;
+    margin-top: none;
+  }
+
+  .thirdsection {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: auto;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 80px;
+    margin-bottom: 100px;
+  }
+
+  .mechanical {
+    width: 255px;
+    height: 108px;
+  }
+  .mechanicaltext {
+    width: 398px;
+    text-align: center;
+    margin-top: 16px;
+  }
+
+  .twosec,
+  .secsec {
+    display: flex;
+    gap: 72px;
+  }
+}
+
+@media (max-width: 700px) {
+  .thirdsection {
+  }
+  .secsec,
+  .twosec {
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+  }
+
+  .batterysection,
+  .lightsection,
+  .monitorsection,
+  .bluetoothsection {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .batteryheader,
+  .batterytext,
+  .lightheader,
+  .lighttext,
+  .monitorheader,
+  .monitortext,
+  .bluetoothheader,
+  .bluetoothtext {
+    text-align: center;
+  }
+}
+.textsection2 {
+  margin-left: 95px;
+  justify-content: center;
+  align-items: center;
+  margin-top: 112px;
+}
+
+.mechanicaltext {
+  color: #7b8bad;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 26px;
+  letter-spacing: 0px;
+  width: 255px;
+  margin-top: 27px;
+}
+
+.mechanical {
+  font-size: 32px;
+  line-height: 36px;
+  letter-spacing: 0px;
+  font-weight: 900;
+}
+
+.secondsection {
+  display: flex;
+  gap: 30px;
+  width: 1110px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 30px;
+}
+
+.textsection2 {
+}
+
+.photosection {
+  display: flex;
+  gap: 30px;
+}
+
+.photo1 {
+  height: 480px;
+  width: 214px;
+}
+
+.photo2 {
+  height: 480px;
+  width: 445px;
+}
+
+.monitorheader,
+.bluetoothheader,
+.batteryheader,
+.lightheader {
+  color: #162542;
+  font-size: 24px;
+  line-height: 28px;
+  letter-spacing: 0px;
+  font-weight: 900;
+  margin-top: 48px;
+}
+
+.monitortext,
+.bluetoothtext,
+.batterytext,
+.lighttext {
+  color: #7b8bad;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 26px;
+  letter-spacing: 0px;
+  width: 255px;
+  margin-top: 24px;
+}
+
+.thirdsection {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  width: 1110px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 168px;
+  margin-bottom: 200px;
+}
+
+.twosec,
+.secsec {
+  display: flex;
+  gap: 24px;
+}
